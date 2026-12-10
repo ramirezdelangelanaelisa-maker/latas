@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto PAEC: Espacios que nos unen — CBTIS No. 5</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Barra superior de autoría -->
+    <div class="integrantes-equipo">
+        Integrantes del equipo: Ana Elisa Ramírez Del Angel, Ana Luisa Olivares Hernández | CBTIS No. 5
+    </div>
+
+    <!-- Aviso del proyecto -->
+    <div class="letrero-superior">
+        ♻️ Proyecto PAEC: "Espacios que nos unen" — Total reunido: $26,931 | Propuesta de mueble: $5,000
+    </div>
+
+    <!-- 1. Portada introductoria y navegación -->
+    <header class="header" id="inicio">
+        <div class="menu-container">
+            <a href="#inicio" class="logo">🌱 Espacios que nos unen</a>
+            <input type="checkbox" id="menu">
+            <label for="menu">
+                <img src="imagenes/img 1.jpeg" class="menu-ico" alt="Menú">
+            </label>
+            <nav class="nad">
+                <ul>
+                    <li><a href="#inicio">Portada</a></li>
+                    <li><a href="#consiste">Propósito</a></li>
+                    <li><a href="#registro-latas">Registro</a></li>
+                    <li><a href="#organizacion">Recursos</a></li>
+                    <li><a href="#diseno-espacios">Espacios</a></li>
+                    <li><a href="#evidencias">Evidencias</a></li>
+                    <li><a href="#reflexion">Reflexión</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-content">
+            <div class="header-txt">
+                <span class="badge-plantel">CBTIS No. 5 • Proyecto PAEC</span>
+                <h1>Espacios que <span>nos unen</span></h1>
+                <p>
+                    Iniciativa escolar comunitaria del <strong>CBTIS No. 5</strong> enfocada en promover la creación y acondicionamiento de espacios de convivencia aprovechando materiales reutilizables y reciclados con la participación de estudiantes, docentes, familias y comunidad escolar.
+                </p>
+                <div class="ficha-alumno">
+                    <p><strong>Proyecto:</strong> "Espacios que nos unen"</p>
+                    <p><strong>Plantel:</strong> CBTIS No. 5</p>
+                    <p><strong>Alumno(a) / Equipo:</strong> Ana Elisa Ramírez Del Angel, Ana Luisa Olivares Hernández</p>
+                    <p><strong>Grupo:</strong> 5EV</p>
+                </div>
+                <a href="#consiste" class="btn-1">Conocer el proyecto</a>
+            </div>
+            <div class="header-img">
+                <img src="imagenes/img 2.jpeg" alt="Estudiantes conviviendo en el CBTIS No. 5">
+            </div>
+        </div>
+
+        <div class="wave-shape"></div>
+    </header>
+
+    <!-- 2. ¿En qué consiste el proyecto? -->
+    <section class="break-container" id="consiste">
+        <h2>¿En qué consiste el proyecto?</h2>
+        <p class="subtitulo-seccion">
+            El proyecto tiene como objetivo promover la creación y acondicionamiento de espacios de convivencia dentro del plantel mediante la participación de estudiantes, docentes, familias y comunidad escolar, aprovechando materiales reutilizables y reciclados para generar lugares agradables, seguros y funcionales donde los estudiantes puedan descansar, realizar tareas, leer, comer, jugar y convivir, favoreciendo la sana convivencia, el sentido de pertenencia y el manejo adecuado de las emociones.
+        </p>
+
+        <div class="break">
+            <div class="break-1">
+                <img src="imagenes/img 13.jpeg" alt="Convivencia y recreación">
+                <div>
+                    <h3>Jugar y convivir</h3>
+                    <p>Fomento de la sana convivencia estudiantil.</p>
+                </div>
+            </div>
+            <div class="break-1">
+                <img src="imagenes/img 17.jpeg" alt="Lectura y descanso">
+                <div>
+                    <h3>Descansar y leer</h3>
+                    <p>Áreas tranquilas y funcionales en el plantel.</p>
+                </div>
+            </div>
+            <div class="break-1">
+                <img src="imagenes/img 18.jpeg" alt="Tareas y alimentos">
+                <div>
+                    <h3>Tareas y comida</h3>
+                    <p>Espacios seguros para el día escolar.</p>
+                </div>
+            </div>
+            <div class="break-1">
+                <img src="imagenes/img 6.jpeg" alt="Reciclaje comunitario">
+                <div>
+                    <h3>Reutilización y reciclaje</h3>
+                    <p>Participación de toda la comunidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Registro digital de recolección de latas de aluminio -->
+    <section class="seccion-vinetas" id="registro-latas">
+        <h2>Registro digital de recolección de latas de aluminio</h2>
+        <p class="texto-claro">
+            Llevar un control ordenado en Excel permite organizar y registrar la recolección de latas de aluminio por grupo, dar seguimiento a las entregas y respaldar la información del proyecto. La tabla debe incluir los campos: <em>Grupo</em>, <em>Nombre del responsable</em>, <em>Cantidad de latas recolectadas</em>, <em>Fecha de entrega</em> y <em>Total acumulado por grupo</em>.
+        </p>
+
+        <div class="registro-grid">
+            <div class="excel-preview-card">
+                <h3>Captura de tabla en Excel</h3>
+                <img src="imagenes/img 12.png" alt="Tabla en Excel con columnas GRUPO, ALUMNOS y CARRERA">
+            </div>
+
+            <!-- Función JS #1: Calculadora de latas por grupo -->
+            <div class="calc-card">
+                <h3>Calculadora de latas recolectadas</h3>
+                <p>Suma las cantidades de latas recolectadas por diferentes grupos:</p>
+                <div id="lista-calculo-grupos">
+                    <div class="fila-calc">
+                        <input type="text" class="input-grupo" placeholder="Grupo (ej. 1AM)">
+                        <input type="number" min="0" class="input-latas" placeholder="Cantidad de latas">
+                    </div>
+                </div>
+                <div class="botones-calc">
+                    <button type="button" class="btn-2" onclick="agregarFilaGrupo()">+ Agregar grupo</button>
+                    <button type="button" class="btn-3" onclick="calcularTotalLatas()">Sumar latas</button>
+                </div>
+                <div id="resultado-latas" class="resultado-box">
+                    Total calculado: <strong>0</strong> latas
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4 y 5. Organización de la recolección y venta de materiales -->
+    <section class="info" id="organizacion">
+        <div class="info-circle-bg"></div>
+        <div class="info-container">
+            <div class="info-img">
+                <img src="imagenes/img 1.jpeg" alt="Material reciclado y organización">
+            </div>
+            <div class="info-txt">
+                <h2>Organización, economía circular y recursos obtenidos</h2>
+                <p>
+                    <strong>Participación, clasificación y entrega:</strong> Los grupos escolares participaron en la recolección, clasificación y almacenamiento de las latas de aluminio y materiales reciclables, organizando su entrega para impulsar la economía circular comunitaria y reducir residuos.
+                </p>
+                <p>
+                    <strong>Total reunido y destino de los recursos:</strong> Con la recolección y venta de materiales se juntó un total de <strong>$26,931</strong>. Con este dinero reunido se ha pensado comprar un mueble de <strong>$5,000</strong> como parte del acondicionamiento de los espacios de convivencia del CBTIS No. 5, aprovechando el resto de los recursos para seguir equipando y mejorando las áreas escolares.
+                </p>
+                <div class="resumen-montos">
+                    <span>💰 Total juntado: <strong>$26,931</strong></span>
+                    <span>🪑 Mueble proyectado: <strong>$5,000</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Diseño de los espacios de convivencia -->
+    <section class="products-container" id="diseno-espacios">
+        <h2>Diseño de los espacios de convivencia</h2>
+        <p class="subtitulo-seccion">
+            Las propuestas de acondicionamiento dentro del <strong>CBTIS No. 5</strong> consideran el uso de <strong>material de fierro</strong> por su resistencia y durabilidad, e incluyen la propuesta de adquirir un mueble de <strong>$5,000</strong> con parte de los <strong>$26,931</strong> juntados para crear zonas donde los estudiantes puedan descansar, leer, comer, realizar tareas y convivir.
+        </p>
+
+        <div class="box-montaña">
+            <div class="box">
+                <img src="imagenes/img 10.jpeg" alt="Propuesta de mueble para el espacio de convivencia)">
+                <div class="product-txt">
+                    <h3>Propuesta de mueble </h3>
+                    <p class="precio">Estimado: $5,000</p>
+                    <p class="desc-espacio">Opción de mobiliario considerado para acondicionar el área de convivencia con el recurso reunido.</p>
+                </div>
+            </div>
+            <div class="box">
+                <img src="imagenes/img 11.jpeg" alt="Detalle o vista complementaria del mueble ">
+                <div class="product-txt">
+                    <h3>Detalle del mueble </h3>
+                    <p class="precio">Con cargo a $26,931</p>
+                    <p class="desc-espacio">Complemento visual del mobiliario pensado para uso cotidiano, estudio o descanso de los alumnos.</p>
+                </div>
+            </div>
+            <div class="box">
+                <img src="imagenes/img 15.jpeg" alt="Estructura de fierro y distribución">
+                <div class="product-txt">
+                    <h3>Mobiliario de fierro</h3>
+                    <p class="precio">Resistencia y durabilidad</p>
+                    <p class="desc-espacio">Diseño resistente al uso diario y a las condiciones del plantel para descansar, leer y comer.</p>
+                </div>
+            </div>
+            <div class="box">
+                <img src="imagenes/img 13.jpeg" alt="Espacio para tareas y convivencia">
+                <div class="product-txt">
+                    <h3>Áreas de tareas y convivencia</h3>
+                    <p class="precio">Espacio funcional</p>
+                    <p class="desc-espacio">Distribución pensada para realizar tareas, jugar, convivir y fortalecer el sentido de pertenencia.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Función JS #2: Encuesta interactiva de preferencia de espacio -->
+        <div class="encuesta-box">
+            <h3>Encuesta interactiva: ¿Qué espacio de convivencia prefieres?</h3>
+            <div class="encuesta-opciones">
+                <button type="button" class="btn-2" onclick="votarEspacio('descanso')">Descansar</button>
+                <button type="button" class="btn-2" onclick="votarEspacio('tareas')">Realizar tareas</button>
+                <button type="button" class="btn-2" onclick="votarEspacio('leer')">Leer</button>
+                <button type="button" class="btn-2" onclick="votarEspacio('comer')">Comer</button>
+                <button type="button" class="btn-2" onclick="votarEspacio('convivir')">Convivir</button>
+            </div>
+            <div id="resultados-encuesta" class="resultados-encuesta"></div>
+        </div>
+    </section>
+
+    <!-- 7. Evidencias reales: "Espacios que nos unen en el CBTIS No. 5" -->
+    <section class="evidencias-section" id="evidencias">
+        <h2>Evidencias reales: "Espacios que nos unen en el CBTIS No. 5"</h2>
+        <p class="subtitulo-seccion">Galería de evidencias del proyecto, recolección, participación escolar y propuestas de mobiliario.</p>
+
+        <div class="filter-buttons">
+            <button type="button" class="btn-2" onclick="filtrarEvidencias('todas')">Todas</button>
+            <button type="button" class="btn-2" onclick="filtrarEvidencias('actividades')">Actividades y recolección</button>
+            <button type="button" class="btn-2" onclick="filtrarEvidencias('mueble')">Propuesta de mueble</button>
+        </div>
+
+        <div class="galeria-grid" id="galeria-evidencias">
+            <!-- Se renderiza desde script.js -->
+        </div>
+    </section>
+
+    <!-- 8. Reflexión personal + Funciones JS adicionales -->
+    <section class="app-container" id="reflexion">
+        <div class="app-txt">
+            <h2>Reflexión personal</h2>
+            <p>
+                Contar con espacios adecuados dentro de la escuela es importante para que los estudiantes tengan lugares seguros y agradables donde descansar, leer, comer, hacer tareas y convivir, lo que favorece el bienestar emocional, el sentido de pertenencia y la sana convivencia en toda la comunidad escolar del CBTIS No. 5.
+            </p>
+            <p>
+                Reciclar latas de aluminio y reutilizar materiales ayuda a cuidar el medio ambiente al disminuir desechos, mientras que trabajar en equipo fomenta valores como la responsabilidad, la empatía y la cooperación, permitiendo reunir $26,931 para avanzar en mejoras concretas como la posible compra de un mueble de $5,000.
+            </p>
+            <p class="frase-destacada">
+                "Cuidar y valorar los Espacios que nos unen es cuidar nuestra convivencia diaria y el bienestar de nuestra comunidad escolar."
+            </p>
+
+            <!-- Función JS #3: Mensajes de reflexión y contador de personas que consideran importante el proyecto -->
+            <div class="interaccion-reflexion">
+                <button type="button" class="btn-1" onclick="mostrarReflexionAleatoria()">Mensaje sobre el cuidado</button>
+                <button type="button" class="btn-2" onclick="sumarApoyo()">Considero importante el proyecto (<span id="contador-apoyo">0</span>)</button>
+            </div>
+            <p id="mensaje-reflexion" class="mensaje-reflexion"></p>
+        </div>
+
+        <div class="app-img">
+            <img src="imagenes/img 8.jpeg" alt="Evidencia del proyecto en el CBTIS No. 5">
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="footer" id="contacto">
+        <div class="footer-container">
+            <div class="link">
+                <h3>Proyecto PAEC</h3>
+                <a href="#inicio">Portada</a>
+                <a href="#consiste">¿En qué consiste?</a>
+                <a href="#diseno-espacios">Diseño de espacios</a>
+            </div>
+            <div class="link">
+                <h3>Seguimiento</h3>
+                <a href="#registro-latas">Registro de latas</a>
+                <a href="#organizacion">Total juntado: $26,931</a>
+                <a href="#evidencias">Evidencias reales</a>
+            </div>
+            <div class="link">
+                <h3>CBTIS No. 5</h3>
+                <a href="#reflexion">Reflexión personal</a>
+                <p class="pie-info">Integrantes: Ana Elisa Ramírez Del Angel, Ana Luisa Olivares Hernández</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
